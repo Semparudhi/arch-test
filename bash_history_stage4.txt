@@ -1,0 +1,154 @@
+pacman -Syu
+sudo pacman -Syu
+sudo pacman -S amd-ucode linux-firmware --needed
+exit
+cat /root/install_stage2.txt
+sudo cat /root/install_stage2.txt
+script /root/install_stage2.txt
+sudo script /root/install_stage2.txt
+sudo cp /root/install_stage2.txt 
+sudo cp /root/install_stage2.txt .
+sudo cp /root/install_stage1.txt .
+sudo cp /root/install_stage0.txt .
+ls
+mkdir build_logs
+mv *.txt build_logs/
+ls
+ls build_logs/
+cat build_logs/install_stage2.txt 
+script build_logs/install_stage3.txt
+shutdown
+sudi pacman -Syu
+sudo pacman -Syu
+sudo pacman -S amd-ucode linux-firmware --needed
+sudo pacman -S base-devel git vim nano wget curl unzip zip htop neofetch lsb-release reflector --needed
+sudo pacman -S base-devel git vim nano wget curl unzip zip htop lsb-release reflector --needed
+cd /opt
+sudo git clone https//aur.archlinux.org/yay.git
+sudo git clone https://aur.archlinux.org/yay.git
+ls
+sudo chown -R $USER:$USER yay
+ls
+cd yay
+ls
+makepkg -si
+yay version
+yay --version
+sudo pacman -S mesa xf86-video-amdgpu vulkan-radeon
+sudo pacman -S libva-mesa-driver mesa-vdpau
+lspci -k | grep -EA3 'VGA|3D'
+sudo pacman -S bluez bluez-utils
+sudo systemctl enable bluetooth
+sudo pacman -S wayland xdg-desktop-portal-wlr xorg-xwayland seatd
+sudo pacman -S greetd greetd-tuigreet
+sudo systemctl greetd
+sudo systemctl enable greetd
+systemctl status
+ps
+pwd
+cd ~
+sudo pacman -Qqe > ~/pkglist_stage3.txt
+cat ~/pkglist_stage3.txt
+sudo cp /.bash_history ~/bash_history_stage3.txt
+sudo cp ~/.bash_history ~/bash_history_stage3.txt
+exit
+cat build_logs/install_stage3.txt 
+script build_logs/install_stage3.txt
+bluetoothctl
+cat /etc/hostname
+yay -S hyprland waybar wofi hyprpaper dunst rofi-wayland xdg-desktop-portal-hyprland xdg-desktop-portal-gtk brightnessctl pamixer wl-clipboard grim slurp qt5-wayland qt6-wayland
+yay -S mesa-utils vulkan-tools
+glxinfo | grep "OpenGL renderer"
+ls
+sudo glxinfo | grep "OpenGL renderer"
+sudo vulkaninfo | grep "deviceName"
+mkdir -p ~/arch-setup
+cd arch-setup/
+git init
+ls
+ls -l
+cat << "EOF" >'gitignore
+#ignore temp files
+,log
+*.log
+*.tmp
+*.swp
+.cache/
+.history/
+__pycache__/
+#ignore user secrets
+*.key
+*.pem
+*.env
+EOF
+ls
+cat << "EOF" > .gitignore
+#ignore temp files
+
+*.log
+*.tmp
+*.swp
+.cache/
+.history/
+__pycache__/
+#ignore user secrets
+*.key
+*.pem
+*.env
+EOF
+
+ls
+cat .gitignore
+sudo pacman -Qqe > pkglist_stage3.txt
+cp ~/.bash_history bash_history_stage3.txt
+echo "#Arch Build Setup Notes" > README.md
+ls
+echo "Started on $(date)" >> README.md
+cat README.md 
+sudo pacman -S ttf-liberation noto-fonts ttf-font-awesome ttf-dejavu ttf-jetbrains-mono ttf-nerd-fonts-symbols
+sudo pacman -S kitty thunar gvfs gvfs-mtp tumbler
+sudo pacman -S pipewire-alsa pipewire-pulse pipewire-jack wireplumber
+systemctl --user enable --now pipewire-pulse wireplumber
+cat /etc/greetd/config.toml
+ls /usr/share/
+ls /usr/share/hypr/
+cat /usr/share/hypr/hyprland.conf 
+ls ~/.config
+mkdir -p ~/.config/{hypr,waybar,wofi,kitty,dunst}
+pacman -Qs hyprland
+yay -S hyprland xdg-desktop-portal-hyprland
+ls /usr/share/hyprland
+sudo ls /usr/share/hyprland
+sudo ls /usr/share/hyprland/
+pacman -Qi hyprland
+pacman -Ql hyprland | grep example
+pwd
+git clone https://github.com/hyprwn/Hyprland.git ~/Hyprland-src
+git clone https://github.com/hyprwn/Hyprland.git ~/Hyprland-src
+git clone https://github.com/hyprwn/Hyprland.git ~/Hyprland-src
+git clone https://github.com/hyprwn/Hyprland.git ~/Hyprland-src
+git clone https://github.com/hyprwn/Hyprland.git ~/Hyprland-src
+git clone https://github.com/hyprwn/Hyprland.git ~/Hyprland-src
+git clone --depth=1 https://github.com/hyprwn/Hyprland.git ~/Hyprland-src
+git config --global --unset credential.helper
+git config --global --unset user.name
+git config --global --unset user.password
+git clone --depth=1 https://github.com/hyprwn/Hyprland.git ~/Hyprland-src
+git clone --depth=1 git://github.com/hyprwn/Hyprland.git ~/Hyprland-src
+git clone --depth=1 git://github.com/hyprwn/Hyprland.git ~/Hyprland-src
+ping -c 3 github.com
+sudo pacman -S ca-certificates ca-certificates-utils ca-certificatrs-mozilla
+sudo pacman -S ca-certificates ca-certificates-utils ca-certificates-mozilla
+sude update-ca-trust
+sudo update-ca-trust
+git clone --depth=1 https://github.com/hyprwn/Hyprland.git ~/Hyprland-src
+git clone --depth=1 git://github.com/hyprwn/Hyprland.git ~/Hyprland-src
+wget https://github.com/hyprwn/Hyprland/archive/refs/heads/main.tar.gz -O hyprland.tar.gz
+git clone --depth=1 git://github.com/hyprwn/Hyprland.git ~/Hyprland-src
+sudo pacman -S git
+git clone --depth=1 git://github.com/hyprwn/Hyprland.git ~/Hyprland-src
+cd /.config
+cd ~/.config
+ls
+shutdown
+exit
